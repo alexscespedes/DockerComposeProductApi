@@ -1,0 +1,6 @@
+@DockerComposeProductApi_HostAddress = http://localhost:5160
+
+GET {{DockerComposeProductApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
